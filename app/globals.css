@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+  background: #f7f6f3;
+  color: #222;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px 80px;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.day-group {
+  margin-bottom: 24px;
+}
+
+.day-heading {
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #e5e3de;
+  padding-bottom: 4px;
+}
+
+.entry {
+  display: flex;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.entry:last-child {
+  border-bottom: none;
+}
+
+.entry-time {
+  flex-shrink: 0;
+  color: #999;
+  font-size: 12px;
+  width: 44px;
+}
+
+.entry-content {
+  white-space: pre-wrap;
+  word-break: break-word;
+  flex: 1;
+}
+
+.delete-btn {
+  background: none;
+  color: #bbb;
+  padding: 0 4px;
+  margin: 0;
+  font-size: 12px;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 14px;
+  margin-top: 8px;
+}
